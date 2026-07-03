@@ -1,0 +1,28 @@
+{
+  "name": "rhythia-skin-studio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack -p 4000",
+    "build": "next build",
+    "start": "next start -p 4000",
+    "lint": "next lint",
+    "import-library": "node scripts/import-skins-library.mjs"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.1",
+    "adm-zip": "^0.5.17",
+    "file-saver": "^2.0.5",
+    "framer-motion": "^12.40.0",
+    "jszip": "^3.10.1",
+    "lucide-react": "^1.20.0",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.15",
+    "tailwindcss": "^4.3.1"
+  }
+}
